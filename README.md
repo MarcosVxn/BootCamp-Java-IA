@@ -26,6 +26,17 @@ Durante a jornada, meu foco é desenvolver principalmente:
 
 ---
 
+## 📁 Estrutura do repositório
+
+| Pasta | Conteúdo |
+| --- | --- |
+| [01-fundamentos](01-fundamentos) | Exercícios de sintaxe e estruturas de controle |
+| [02-poo](02-poo) | Exercícios de orientação a objetos |
+| [03-spring-boot](03-spring-boot) | APIs com Spring Web, Data e Security |
+| [aulas-java](aulas-java) | Código escrito durante as aulas |
+
+---
+
 # 📚 Conteúdos do Bootcamp
 
 ## 1. Fundamentos para Começar a Programar em Java
